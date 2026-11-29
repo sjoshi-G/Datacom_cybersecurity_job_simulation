@@ -1,4 +1,4 @@
-# Datacom_cybersecurity_job_simulation
+# Datacom cybersecurity job simulation
 Forage job simulation deliverables: ransomware breach impact analysis and a cybersecurity risk assessment.
 Datacom Cybersecurity Job Simulation (Forage)
 Deliverables from the Datacom Cybersecurity job simulation I completed on Forage in October 2026.
